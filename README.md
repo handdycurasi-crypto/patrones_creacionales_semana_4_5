@@ -1,7 +1,7 @@
 # Semana 4 y 5 - Patrones Creacionales
 
 ## Curso
-Lenguajes de Programación Orientada a Objetos II
+Programación Orientada a Objetos II
 
 ## Estudiante
 Handdy Ronald Curasi Zevallos
